@@ -7,7 +7,7 @@
       <div class="acerca-card">
         <div class="card-icon">🎓</div>
         <h3>Académico</h3>
-        <p>Universitario de la carrera de Ingeniería de Sistemas, apasionado por la tecnología, programación, bases de datos y seguridad de la información.</p>
+        <p>Bachiller en Ingeniería de Sistemas e Información, apasionado por la tecnología, programación, documentación y elaboración de proyectos tecnológicos.</p>
       </div>
       <div class="acerca-card highlight">
         <div class="card-icon">⚽</div>
