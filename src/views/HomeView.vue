@@ -126,9 +126,7 @@ mounted() {
     handleScroll() {
       this.showBackToTop = window.scrollY > 500
     },
-    // Revela de una las secciones que YA están a la vista al cargar la página
-    // (caso: entrar directo con #ancla en la URL o refrescar a mitad de página,
-    // donde nunca ocurre el "scroll" que el IntersectionObserver espera)
+
     revealVisibleOnLoad() {
       const sections = document.querySelectorAll('.page section:not(.hero)')
       sections.forEach((section) => {

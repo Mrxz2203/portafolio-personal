@@ -7,7 +7,7 @@
 
       <a href="https://kiseki-green-gab.vercel.app/" target="_blank" class="proyecto-card">
         <div class="proyecto-img-wrapper">
-          <img src="@/assets/Kiseki.png" alt="Kiseki" class="proyecto-img" loading="lazy" />
+          <img src="@/assets/ActKiseki.png" alt="Kiseki" class="proyecto-img" loading="lazy" />
           <div class="proyecto-overlay">
             <span class="proyecto-ver">Ver proyecto ↗</span>
           </div>

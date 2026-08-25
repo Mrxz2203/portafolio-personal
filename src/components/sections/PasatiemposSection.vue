@@ -10,7 +10,7 @@
         </div>
         <div class="hobby-info">
           <h3>Programación</h3>
-          <p>El poder mostrar lo que más te gusta en demostraciones es de lo mejor, este aspecto de sentirse uno mismo como lo es programar.</p>
+          <p>El poder mostrar lo que más te gusta en páginas web o sistemas es de lo mejor, este aspecto de sentirse uno mismo como lo es programar.</p>
         </div>
       </div>
 
@@ -30,7 +30,7 @@
         </div>
         <div class="hobby-info">
           <h3>Player</h3>
-          <p>Me encanta Uma Musume por su manera de entablar relaciones y las historias de los caballos, te amo Nice Nature.
+          <p>Me encanta Uma Musume por su manera de entablar relaciones y las historia de la hípica japonesa, te amo Nice Nature.
            Left 4 Dead el juego de mi infancia, F1 al que falla la insta.</p>
         </div>
       </div>

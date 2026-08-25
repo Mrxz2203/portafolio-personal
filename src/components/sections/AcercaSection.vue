@@ -17,7 +17,7 @@
       <div class="acerca-card">
         <div class="card-icon">✍️</div>
         <h3>Creativo</h3>
-        <p>Me encanta crear historias, poemas como canciones adaptables. Aspirante a futuro estudiante de Psicología (sueño frustrado) .</p>
+        <p>Me encanta crear historias, poemas como canciones adaptables. Aspirante a Psicólogo. (sueño frustrado) .</p>
       </div>
     </div>
 

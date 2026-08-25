@@ -11,7 +11,7 @@
         <h1 class="nombre">
           <span class="accent-red">Garcia</span> Cartagena
         </h1>
-        <p class="subtitulo">Estudiante de Ingeniería de Sistemas de Información.</p>
+        <p class="subtitulo">Ingeniero de Sistemas de Información.</p>
         <a 
   href="https://portafolio-gabriel-garcia.vercel.app/" 
   target="_blank" 

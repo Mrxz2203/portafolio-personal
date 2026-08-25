@@ -4,8 +4,8 @@
 
       <div class="series-text">
         <h2 class="series-title">
-          Creiste que me olvidaria de mis
-          <span class="accent-blue">Series</span>?
+          No, no me olvide de incluir mis 
+          <span class="accent-blue">series</span> favoritas.
         </h2>
         <p class="series-intro">
           Ver los animes como series en su momento fue lo que más me rescató de
