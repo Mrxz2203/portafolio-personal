@@ -1,7 +1,7 @@
 <template>
   <section id="cartas" class="proyectos">
     <div class="section-line"></div>
-    <h2 class="section-title">Mis cartas <span class="accent-red">personalizadas</span></h2>
+    <h2 class="section-title">Cartas <span class="accent-red">personalizadas</span></h2>
 
     <div class="proyectos-grid">
 

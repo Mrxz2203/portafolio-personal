@@ -5,29 +5,27 @@
 
     <div class="acerca-content">
       <div class="acerca-card">
-        <div class="card-icon">🎓</div>
+      
         <h3>Académico</h3>
-        <p>Bachiller en Ingeniería de Sistemas e Información, apasionado por la tecnología, programación, documentación y elaboración de proyectos tecnológicos.</p>
+        <p>Bachiller en Ingeniería de Sistemas e Información, apasionado por la programación, analisis de software y automatización de datos.</p>
       </div>
       <div class="acerca-card highlight">
-        <div class="card-icon">⚽</div>
+   
         <h3>Deportivo</h3>
         <p>Amante del fútbol, hinchando por clubes como el <span class="accent-red">Fútbol Club Arsenal</span> de Inglaterra y <span class="accent-blue">Sporting Cristal</span> de Perú.</p>
       </div>
       <div class="acerca-card">
-        <div class="card-icon">✍️</div>
+       
         <h3>Creativo</h3>
-        <p>Me encanta crear historias, poemas como canciones adaptables. Aspirante a Psicólogo. (sueño frustrado) .</p>
+        <p>Me encanta crear historias y personalizar canciones en letras dedicables.</p>
       </div>
     </div>
 
     <blockquote class="frase">
-      “Mi lema es luchar por mis sueños y no morir en el ‘hubiera’,
-      sino en el éxito o en el fracaso de haberlo intentado.”
+      “Lucha por tus sueños y no mueras pensando en el «hubiera» de un éxito o un fracaso por no haberlo intentado.”
     </blockquote>
 
     <a href="#pasatiempos" class="scroll-down scroll-down-section">
-      <span class="scroll-label">Sigue abajo</span>
       <div class="scroll-arrow">↓</div>
     </a>
   </section>

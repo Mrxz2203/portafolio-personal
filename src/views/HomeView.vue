@@ -5,7 +5,7 @@
     <!-- NAVBAR                                                        -->
     <!-- ============================================================ -->
     <nav class="navbar">
-      <div class="nav-logo">Sitio Web Personal</div>
+      <div class="nav-logo">Web Personal</div>
 
       <button
         class="nav-toggle"

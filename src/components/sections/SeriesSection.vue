@@ -4,7 +4,7 @@
 
       <div class="series-text">
         <h2 class="series-title">
-          No, no me olvide de incluir mis 
+          No me olvide de incluir mis 
           <span class="accent-blue">series</span> favoritas.
         </h2>
         <p class="series-intro">
@@ -12,7 +12,7 @@
           algunos problemas personales, así que siempre que puedo veo su
           continuación o repito su historia para disfrutarlo como un niño esperando sonreír.
         </p>
-        <p class="series-sub">Mis favoritos son:</p>
+        <p class="series-sub">Entre los principales son:</p>
         <ul class="series-lista">
           <li>One Piece.</li>
           <li>Juego de Tronos.</li>

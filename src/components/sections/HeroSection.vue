@@ -25,12 +25,11 @@
       <div class="hero-image-wrapper">
         <div class="image-ring"></div>
         <div class="image-ring ring-2"></div>
-        <img src="@/assets/catpfp.jpg" alt="Gabriel Garcia" class="hero-img" />
+        <img src="@/assets/Nature.png" alt="Gabriel Garcia" class="hero-img" />
         <div class="image-shadow"></div>
-        <span class="deco-tag tag-1">JS</span>
-        <span class="deco-tag tag-2">Vue</span>
-        <span class="deco-tag tag-3">CSS</span>
-        <span class="deco-tag tag-4">React</span>
+        <span class="deco-tag tag-1">QA</span>
+        <span class="deco-tag tag-2">Datos</span>
+        <span class="deco-tag tag-3">Fullstack</span>
       </div>
     </div>
 

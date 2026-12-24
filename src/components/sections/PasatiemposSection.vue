@@ -9,7 +9,7 @@
           <img src="@/assets/progra.png" alt="Programacion" class="hobby-img" loading="lazy" />
         </div>
         <div class="hobby-info">
-          <h3>Programación</h3>
+          <h3>Programador</h3>
           <p>El poder mostrar lo que más te gusta en páginas web o sistemas es de lo mejor, este aspecto de sentirse uno mismo como lo es programar.</p>
         </div>
       </div>
@@ -19,7 +19,7 @@
           <img src="@/assets/Pasatiempo3.jpg" alt="Fanatico de Futbol" class="hobby-img" loading="lazy" />
         </div>
         <div class="hobby-info">
-          <h3>Fanático de Fútbol</h3>
+          <h3>Fifas</h3>
           <p>Solo a un desgraciado se le ocurre hinchar por clubes que te hacen sufrir todos los días, sin embargo es lo que más me representa, intentarlo hasta el final.</p>
         </div>
       </div>
@@ -29,9 +29,9 @@
           <img src="@/assets/Pasatiempo1.jpg" alt="Player" class="hobby-img" loading="lazy" />
         </div>
         <div class="hobby-info">
-          <h3>Player</h3>
-          <p>Me encanta Uma Musume por su manera de entablar relaciones y las historia de la hípica japonesa, te amo Nice Nature.
-           Left 4 Dead el juego de mi infancia, F1 al que falla la insta.</p>
+          <h3>Vicioso</h3>
+          <p>Juego más que todo Uma Musume por su manera de entablar relaciones y las historia de la hípica japonesa.</p>
+         <p>  Y también Left 4 Dead, que es  el juego de mi infancia,  F1 al que falla la insta.</p>
         </div>
       </div>
 
@@ -40,7 +40,7 @@
           <img src="@/assets/Pasatiempo4.jpg" alt="Inspirador" class="hobby-img" loading="lazy" />
         </div>
         <div class="hobby-info">
-          <h3>Inspirador</h3>
+          <h3>¿Músico?</h3>
           <p>Me encanta tocar la guitarra y siempre veo por cosas que me interesa hacer en el futuro como crear poemas.</p>
         </div>
       </div>

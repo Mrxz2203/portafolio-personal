@@ -26,7 +26,6 @@
     </div>
 
     <a href="#series" class="scroll-down scroll-down-section">
-      <span class="scroll-label">Sigue abajo</span>
       <div class="scroll-arrow">↓</div>
     </a>
   </section>
